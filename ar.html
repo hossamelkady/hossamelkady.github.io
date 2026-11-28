@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>حسام القاضي | مطور Backend خبير | PHP و Laravel</title>
+<meta name="description" content="حسام القاضي، مطور Backend خبير وقائد فريق هندسي. أكثر من 20 سنة في بناء منصات وAPIs وأنظمة مؤسسية بـ PHP وLaravel.">
+<meta property="og:title" content="حسام القاضي | مطور Backend خبير | PHP و Laravel"><meta property="og:description" content="حسام القاضي، مطور Backend خبير وقائد فريق هندسي. أكثر من 20 سنة في بناء منصات وAPIs وأنظمة مؤسسية بـ PHP وLaravel.">
+<meta property="og:image" content="https://github.com/hossamelkady.png?size=400">
+<link rel="alternate" hreflang="en" href="index.html">
+<meta name="theme-color" content="#070b14">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23070b14'/><text x='50' y='66' font-size='52' text-anchor='middle' fill='%2338bdf8' font-family='monospace' font-weight='700'>HE</text></svg>">
+<style>
+:root{--bg:#070b14;--bg2:#0d1424;--card:#111a2e;--line:#1e2a45;--text:#e6ecf8;--mute:#93a1c0;--a:#38bdf8;--b:#a78bfa;--c:#34d399}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.glow{position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(600px 400px at 15% 5%,rgba(56,189,248,.14),transparent),radial-gradient(700px 500px at 90% 20%,rgba(167,139,250,.13),transparent),radial-gradient(600px 500px at 50% 100%,rgba(52,211,153,.08),transparent)}
+nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);background:rgba(7,11,20,.7);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;letter-spacing:.5px;font-family:ui-monospace,Menlo,monospace}
+.logo span{color:var(--a)}
+nav ul{display:flex;gap:26px;list-style:none;font-size:.92rem;color:var(--mute)}
+nav ul a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:12px;font-weight:600;font-size:.95rem;border:1px solid var(--line);transition:.25s}
+.btn.primary{background:linear-gradient(135deg,var(--a),var(--b));color:#06101f;border:0}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(56,189,248,.3)}
+.btn.ghost:hover{border-color:var(--a);color:var(--a)}
+.hero{padding:96px 0 72px;display:grid;grid-template-columns:1.4fr 1fr;gap:56px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border:1px solid var(--line);border-radius:99px;font-size:.82rem;color:var(--mute);background:var(--bg2)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 0 0 rgba(52,211,153,.7);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+h1{font-size:clamp(2.4rem,5.5vw,4.2rem);line-height:1.08;margin:22px 0 18px;font-weight:800;letter-spacing:-1.5px}
+.grad{background:linear-gradient(135deg,var(--a),var(--b) 60%,var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mute);font-size:1.12rem;max-width:560px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.photo{position:relative;justify-self:center}
+.photo::before{content:"";position:absolute;inset:-14px;border-radius:50%;background:conic-gradient(from 0deg,var(--a),var(--b),var(--c),var(--a));filter:blur(22px);opacity:.55;animation:spin 9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.photo img{position:relative;width:300px;height:300px;border-radius:50%;object-fit:cover;border:4px solid var(--bg);background:var(--card)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:40px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;text-align:center}
+.stat b{display:block;font-size:2.2rem;font-weight:800}
+.stat span{color:var(--mute);font-size:.88rem}
+section{padding:72px 0}
+.eyebrow{color:var(--a);font-family:ui-monospace,Menlo,monospace;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+h2{font-size:clamp(1.8rem,3.5vw,2.5rem);margin:8px 0 14px;letter-spacing:-.5px}
+.sub{color:var(--mute);max-width:640px;margin-bottom:40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:rgba(56,189,248,.5);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:1.4rem;background:linear-gradient(135deg,rgba(56,189,248,.18),rgba(167,139,250,.18));margin-bottom:16px}
+.card h3{font-size:1.15rem;margin-bottom:8px}
+.card p{color:var(--mute);font-size:.95rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tag{font-size:.76rem;padding:4px 11px;border-radius:99px;background:rgba(56,189,248,.1);color:var(--a);border:1px solid rgba(56,189,248,.2)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.skill h4{margin-bottom:12px;font-size:1rem;color:var(--b)}
+.timeline{position:relative;border-left:2px solid var(--line);margin-left:8px}
+.job{position:relative;padding:0 0 38px 32px}
+.job::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--a);box-shadow:0 0 0 4px var(--bg),0 0 18px var(--a)}
+.job .when{font-family:ui-monospace,Menlo,monospace;font-size:.8rem;color:var(--c)}
+.job h3{font-size:1.2rem;margin:4px 0 2px}
+.job .org{color:var(--mute);margin-bottom:8px}
+.job ul{margin-left:18px;color:var(--mute);font-size:.95rem}
+.job li{margin-bottom:4px}
+.work{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.work .card{padding:22px}
+.work small{color:var(--b);font-family:ui-monospace,Menlo,monospace;font-size:.75rem}
+.contact{text-align:center;background:linear-gradient(135deg,rgba(56,189,248,.1),rgba(167,139,250,.1));border:1px solid var(--line);border-radius:28px;padding:64px 24px}
+.contact .cta{justify-content:center}
+footer{padding:36px 0;text-align:center;color:var(--mute);font-size:.85rem;border-top:1px solid var(--line);margin-top:72px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:56px;text-align:center}.lead{margin:0 auto}.cta{justify-content:center}.photo img{width:220px;height:220px}.stats{grid-template-columns:repeat(2,1fr)}nav ul{display:none}.photo{order:-1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+.code{background:#0a0f1d;border:1px solid var(--line);border-radius:16px;box-shadow:0 20px 50px rgba(0,0,0,.45);overflow:hidden;margin-top:26px;max-width:560px;text-align:left;direction:ltr}
+.code .bar{display:flex;gap:7px;align-items:center;padding:11px 14px;background:#0d1424;border-bottom:1px solid var(--line);font:.75rem ui-monospace,Menlo,monospace;color:var(--mute)}
+.code .bar i{width:11px;height:11px;border-radius:50%;display:inline-block}
+.code pre{padding:16px 18px;font:.84rem/1.7 ui-monospace,Menlo,Consolas,monospace;color:#cbd5f0;white-space:pre-wrap;min-height:210px}
+.k{color:#a78bfa}.s{color:#34d399}.f{color:#38bdf8}.cm{color:#5b6b8c}.caret{display:inline-block;width:8px;height:1em;background:var(--a);vertical-align:-2px;animation:bl 1s steps(1) infinite}
+@keyframes bl{50%{opacity:0}}
+.eyebrow{font-family:ui-monospace,Menlo,monospace}
+.lang{font-family:ui-monospace,Menlo,monospace;font-weight:600;font-size:.8rem;padding:7px 12px;border:1px solid var(--line);border-radius:10px;color:var(--mute)}
+.lang:hover{color:var(--a);border-color:var(--a)}
+nav .r{display:flex;gap:10px;align-items:center}
+.shot{width:100%;border-radius:12px;border:1px solid var(--line);margin-bottom:14px;display:block;aspect-ratio:16/9;object-fit:cover;object-position:top}
+a.card{display:block}.work{align-items:start}
+.vis{font-size:.8rem;color:var(--a);margin-top:10px;display:inline-block;font-family:ui-monospace,Menlo,monospace}
+form.cf{max-width:560px;margin:34px auto 0;display:grid;gap:12px;text-align:start}
+.cf input,.cf textarea{width:100%;padding:13px 15px;border-radius:12px;border:1px solid var(--line);background:var(--bg2);color:var(--text);font:inherit}
+.cf input:focus,.cf textarea:focus{outline:0;border-color:var(--a)}
+.cf button{cursor:pointer;border:0;font:inherit;font-weight:600}
+.cf .msg{font-size:.9rem;min-height:1.2em;color:var(--c);text-align:center}
+.btn.wa{background:#25d366;color:#05220f;border:0}
+.btn.wa:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(37,211,102,.3)}
+.hp{position:absolute;opacity:0;height:0;width:0;padding:0!important;border:0!important;pointer-events:none}
+[dir=rtl] .job{padding:0 32px 38px 0}[dir=rtl] .timeline{border-left:0;border-right:2px solid var(--line);margin:0 8px 0 0}[dir=rtl] .job::before{left:auto;right:-8px}[dir=rtl] .job ul{margin:0 18px 0 0}[dir=rtl] body,[dir=rtl] h1,[dir=rtl] h2{letter-spacing:0}
+body[dir=rtl]{font-family:"Segoe UI",Tahoma,"Noto Sans Arabic",system-ui,sans-serif}
+@media(max-width:820px){.code{margin-left:auto;margin-right:auto}}
+</style>
+</head>
+<body dir="rtl">
+<div class="glow"></div>
+<nav><div class="wrap">
+  <a class="logo" href="#top" dir="ltr">&lt;<span>H</span>Elkady /&gt;</a>
+  <ul><li><a href="#about">نبذة</a></li><li><a href="#services">الخدمات</a></li><li><a href="#skills">المهارات</a></li><li><a href="#experience">الخبرات</a></li><li><a href="#work">الأعمال</a></li><li><a href="#contact">تواصل</a></li></ul>
+  <div class="r"><a class="lang" href="index.html" hreflang="en">EN</a><a class="btn primary" href="#contact">وظّفني</a></div>
+</div></nav>
+<main id="top" class="wrap">
+  <header class="hero">
+    <div>
+      <span class="pill"><i class="dot"></i> متاح للعمل الحر والمشاريع والدوام الجزئي</span>
+      <h1>أهلاً، أنا <span class="grad">حسام القاضي</span>.<br>أبني أنظمة Backend قابلة للتوسع.</h1>
+      <p class="lead">مطور Backend خبير وقائد فريق هندسي بخبرة تزيد عن 20 سنة في PHP وLaravel. أصمم APIs آمنة وقواعد بيانات سريعة ومنصات ويب متكاملة، من بوابات إخبارية بملايين المشاهدات إلى أنظمة الصحة والتعليم الإلكتروني والعيادات.</p>
+      <div class="cta">
+        <a class="btn primary" href="#contact">ابدأ مشروعك</a>
+        <a class="btn ghost" href="assets/Hossam_Elkady_CV.pdf" download>حمّل السيرة الذاتية (PDF)</a>
+        <a class="btn wa" href="https://wa.me/201020633000?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A3%D8%B3%D8%AA%D8%A7%D8%B0%20%D8%AD%D8%B3%D8%A7%D9%85%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%AA%D9%81%D9%88%D9%84%D9%8A%D9%88%20%D8%A8%D8%AA%D8%A7%D8%B9%D9%83%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AA%D9%83%D9%84%D9%85%20%D9%85%D8%B9%D8%A7%D9%83%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9." target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn ghost" href="https://github.com/hossamelkady" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/hossamelkady" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+      <div class="code"><div class="bar"><i style="background:#ff5f56"></i><i style="background:#ffbd2e"></i><i style="background:#27c93f"></i><span style="margin-left:8px">hossam.php</span></div><pre id="code" aria-label="Profile summary as code"></pre></div>
+    </div>
+    <div class="photo"><img src="https://github.com/hossamelkady.png?size=600" alt="حسام القاضي" onerror="this.style.display='none'"></div>
+  </header>
+  <div class="stats rv"><div class="stat"><b dir="ltr" class="grad" data-n="20" data-s="+">0</b><span>سنة خبرة</span></div><div class="stat"><b dir="ltr" class="grad" data-n="180" data-s="+">0</b><span>منصة تم تسليمها</span></div><div class="stat"><b dir="ltr" class="grad" data-n="15" data-s="+">0</b><span>سنة في أدوار Backend العليا</span></div><div class="stat"><b dir="ltr" class="grad" data-n="5" data-s="+">0</b><span>سنوات في قيادة فرق هندسية</span></div></div>
+  <section id="about" class="rv"><div class="eyebrow">نبذة</div><h2>مهندس، مصمم أنظمة، وقائد فريق</h2><p class="sub">منذ 2003 سلّمت برمجيات لقطاعات الإعلام والصحة والتعليم والتجارة الإلكترونية والحكومة في مصر والسعودية ومنطقة الشرق الأوسط. أعمل بيدي في الكود وأقود الفرق بأسلوب Agile وأحوّل متطلبات العمل إلى أنظمة نظيفة سهلة الصيانة. عملت أيضاً على مشروع مدرسي ومشروع متعدد المستأجرين.</p></section>
+  <section id="services" class="rv"><div class="eyebrow">الخدمات</div><h2>ماذا أقدم لك</h2><p class="sub">نطاق واضح، مواعيد صادقة، وبرمجيات تعمل مع اختبارات وتوثيق.</p><div class="grid"><div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></div><h3>تطبيقات Laravel وواجهات REST</h3><p>تطبيقات مخصصة وAPIs آمنة مع تسجيل الدخول والصلاحيات والتحقق من البيانات والاختبارات الآلية.</p><div class="tags"><span class="tag">Laravel</span><span class="tag">PHP 8</span><span class="tag">MySQL</span></div></div><div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2M10 21v-3h4v3"/></svg></div><h3>أنظمة متعددة المستأجرين ومؤسسية</h3><p>أنظمة ERP وCRM وإدارة مبنية للنمو بمعمارية نظيفة وتقارير.</p><div class="tags"><span class="tag">Architecture</span><span class="tag">SaaS</span><span class="tag">Reporting</span></div></div><div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/><path d="M8 12h2l1.5-3 2 6 1.5-3h1"/></svg></div><h3>أنظمة طبية وعيادات</h3><p>مرضى وزيارات ومواعيد وحسابات وتقارير للعيادات والمعامل والمستشفيات.</p><div class="tags"><span class="tag">Healthcare</span><span class="tag">Booking</span><span class="tag">Billing</span></div></div><div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13l-2 2M14 11l2-2M3 21l5-5"/><path d="M8 8l8 8-2.5 2.5a4 4 0 0 1-5.7 0L5.5 16.2a4 4 0 0 1 0-5.7zM15 3l6 6M12 6l6 6" /></svg></div><h3>تكاملات ومدفوعات</h3><p>بوابات دفع وAPIs خارجية وWebhooks ومهام مجدولة وسكربتات أتمتة.</p><div class="tags"><span class="tag">Paymob</span><span class="tag">Fawry</span><span class="tag">Webhooks</span></div></div><div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5 5L3 18l3 3 6.7-6.7a4 4 0 0 0 5-5l-2.4 2.4-2.6-.6-.6-2.6z"/></svg></div><h3>إصلاح الأخطاء وتحديث الأنظمة القديمة</h3><p>أجد السبب الجذري وأصلحه وأحدّث كود PHP القديم دون كسر ما يعمل.</p><div class="tags"><span class="tag">Debugging</span><span class="tag">Refactoring</span><span class="tag">Performance</span></div></div><div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2.1-.1-2.9a2.2 2.2 0 0 0-2.9-.1z"/><path d="M12 15l-3-3a22 22 0 0 1 2-4 12 12 0 0 1 11-5c0 2.7-.8 7.5-5 11a22 22 0 0 1-4 2zM9 12H4s.6-3 2-4c1.6-1 5 0 5 0M12 15v5s3-.6 4-2c1-1.6 0-5 0-5"/></svg></div><h3>نشر واستشارات</h3><p>إعداد السيرفرات وCI/CD وضبط قواعد البيانات ونصائح تقنية لفريقك أو منتجك.</p><div class="tags"><span class="tag">Linux</span><span class="tag">Git CI/CD</span><span class="tag">Azure</span></div></div></div></section>
+  <section id="skills" class="rv"><div class="eyebrow">المهارات</div><h2>الأدوات التي أعمل بها</h2><p class="sub"></p><div class="skills"><div class="card skill"><h4>Backend</h4><div class="tags" style="margin-top:0"><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">CodeIgniter</span><span class="tag">REST APIs</span><span class="tag">MVC / HMVC</span><span class="tag">OOP</span></div></div><div class="card skill"><h4>البيانات وDevOps</h4><div class="tags" style="margin-top:0"><span class="tag">MySQL</span><span class="tag">Query optimisation</span><span class="tag">Caching</span><span class="tag">Linux</span><span class="tag">Git</span><span class="tag">CI/CD</span><span class="tag">Azure</span></div></div><div class="card skill"><h4>الأنظمة</h4><div class="tags" style="margin-top:0"><span class="tag">Odoo ERP</span><span class="tag">Custom ERP & CRM</span><span class="tag">E-commerce</span><span class="tag">E-learning</span></div></div><div class="card skill"><h4>القيادة</h4><div class="tags" style="margin-top:0"><span class="tag">Agile / Scrum</span><span class="tag">Product management</span><span class="tag">Solution design</span><span class="tag">Mentoring</span></div></div></div></section>
+  <section id="experience" class="rv"><div class="eyebrow">الخبرات</div><h2>أبرز المحطات</h2><p class="sub"></p><div class="timeline"><div class="job"><span class="when">2022 – 2026</span><h3>مطور Backend أول</h3><div class="org">مجموعة اليوم القابضة للصحافة والطباعة والنشر</div><ul><li>بناء خدمات Backend لبوابات إخبارية عالية الزيارات وأنظمة النشر الداخلية.</li><li>تحسين MySQL وطبقات التخزين المؤقت وAPIs آمنة تخدم ملايين المشاهدات.</li></ul></div><div class="job"><span class="when">2021 – 2022</span><h3>مطور Backend أول</h3><div class="org">Egysite</div><ul><li>تسليم منصات تجارة إلكترونية ومنصات شركات متعددة المستأجرين بـ Laravel وCodeIgniter.</li><li>ربط بوابات الدفع وأدوات CRM وتقارير لحظية.</li></ul></div><div class="job"><span class="when">2019 – 2020</span><h3>قائد فريق هندسي</h3><div class="org">شفاء، منصة الصحة الرقمية والصيدلية الإلكترونية في مصر</div><ul><li>قيادة فريق من مطوري Backend وFrontend عبر سبرينتات Agile ومراجعات الكود.</li><li>بناء خدمات للطلبات والمخزون اللحظي وتكاملات سلسلة الإمداد.</li></ul></div><div class="job"><span class="when">2019 – 2020</span><h3>قائد فريق</h3><div class="org">Shifters</div><ul><li>قيادة تبني Agile وتسليم منتجات العملاء الرقمية عبر دورة التطوير كاملة.</li></ul></div><div class="job"><span class="when">2017 – 2019</span><h3>مدير مشاريع</h3><div class="org">eMarketingAcademy و Brandkey</div><ul><li>تسليم منصات تعليم إلكتروني وحلول ويب من تحديد النطاق حتى الإطلاق.</li></ul></div><div class="job"><span class="when">2013 – 2017</span><h3>مدير مشاريع ومهندس أول</h3><div class="org">Topline، السعودية</div><ul><li>إدارة مشاريع برمجية كبيرة تشمل بوابات حكومية وتجارية.</li></ul></div><div class="job"><span class="when">2003 – 2013</span><h3>مطور PHP أول وأدوار قيادية مبكرة</h3><div class="org">Hendawy Group وSanatech وWeb Technologies وغيرها</div><ul><li>نماذج قواعد بيانات مؤسسية ومحركات Backend وأتمتة أعمال. أسست شركة خدمات ويب.</li></ul></div></div><p class="sub" style="margin-top:8px"><b>التعليم:</b> بكالوريوس هندسة الحاسب والتحكم، جامعة المنصورة (2003). <b>اللغات:</b> العربية (الأم)، الإنجليزية (احترافية).</p></section>
+  <section id="work" class="rv"><div class="eyebrow">الأعمال</div><h2>منصات بنيتها أو قدتها</h2><p class="sub">عينة من أكثر من 180 مشروعاً. الأمثلة مفتوحة المصدر والأدوات على GitHub.</p><div class="work" style="grid-template-columns:repeat(auto-fit,minmax(235px,1fr))"><a class="card" href="https://chefaa.com" target="_blank" rel="noopener"><img class="shot" loading="lazy" src="assets/chefaa.jpg" alt="شفاء (Chefaa)"><small>صحة رقمية</small><h3>شفاء (Chefaa)</h3><p>Backend أساسي وسير عمل طلبات الصيدلية.</p><span class="vis">زيارة الموقع ←</span></a><a class="card" href="https://alyaum.com" target="_blank" rel="noopener"><img class="shot" loading="lazy" src="assets/alyaum.jpg" alt="اليوم"><small>أخبار وإعلام</small><h3>اليوم</h3><p>منصة نشر عالية التزامن وبوابات تدريب.</p><span class="vis">زيارة الموقع ←</span></a><a class="card" href="https://saudiauto.com.sa" target="_blank" rel="noopener"><img class="shot" loading="lazy" src="assets/saudiauto.jpg" alt="سعودي أوتو"><small>سيارات</small><h3>سعودي أوتو</h3><p>معمارية المحتوى وقاعدة بيانات السيارات.</p><span class="vis">زيارة الموقع ←</span></a><a class="card" href="https://gymnastics.sa" target="_blank" rel="noopener"><img class="shot" loading="lazy" src="assets/gymnastics.jpg" alt="الاتحاد السعودي للجمباز"><small>رياضة</small><h3>الاتحاد السعودي للجمباز</h3><p>بوابة الاتحاد ومعلومات البطولات.</p><span class="vis">زيارة الموقع ←</span></a><a class="card" href="https://ahlelshorouk.com" target="_blank" rel="noopener"><img class="shot" loading="lazy" src="assets/ahlelshorouk.jpg" alt="أهل الشروق"><small>مجتمع وأخبار</small><h3>أهل الشروق</h3><p>منصة نشر محلية عالية الزيارات وميزات مجتمعية.</p><span class="vis">زيارة الموقع ←</span></a><a class="card" href="https://hrsigma.net" target="_blank" rel="noopener"><img class="shot" loading="lazy" src="assets/hrsigma.jpg" alt="HR Sigma"><small>موارد بشرية وتدريب</small><h3>HR Sigma</h3><p>وحدات إدارة الموارد البشرية ومحركات التقارير.</p><span class="vis">زيارة الموقع ←</span></a><a class="card" href="https://quantum-pmc.com" target="_blank" rel="noopener"><img class="shot" loading="lazy" src="assets/quantum.jpg" alt="Quantum PMC"><small>استشارات</small><h3>Quantum PMC</h3><p>بوابة استشارات للشركات ومحرك تواصل مع العملاء.</p><span class="vis">زيارة الموقع ←</span></a><a class="card" href="https://brandkey.org" target="_blank" rel="noopener"><img class="shot" loading="lazy" src="assets/brandkey.jpg" alt="Brandkey"><small>وكالة رقمية</small><h3>Brandkey</h3><p>بوابة وكالة تسويق: إدارة المشاريع ومعمارية Backend.</p><span class="vis">زيارة الموقع ←</span></a></div><div class="work" style="grid-template-columns:repeat(auto-fit,minmax(235px,1fr));margin-top:18px"><div class="card"><small>رعاية صحية</small><h3>Verde Care</h3><p>APIs وحجز العملاء وسجلات المرضى.</p></div><div class="card"><small>تعليم إلكتروني</small><h3>خد كورس</h3><p>تقديم الكورسات والتحكم في الفيديو والتقييمات.</p></div><div class="card"><small>سياحة</small><h3>Egypt Holidays Tours</h3><p>بحث الباقات ومحرك الحجز ومسار الدفع.</p></div><div class="card"><small>نظام عيادات</small><h3>إدارة عيادة أسنان</h3><p>أطباء ومرضى وزيارات ومواعيد وحسابات وتقارير.</p></div><div class="card"><small>معمل طبي</small><h3>Premier Dental Lab</h3><p>تتبع الطلبات وإدارة الحالات وواجهة للأطباء.</p></div><div class="card"><small>تعليم</small><h3>نظام مراكز تعليمية</h3><p>حضور وغياب وواجبات عبر المجموعات لمراكز التعليم.</p></div><div class="card"><small>أنظمة مدمجة</small><h3>نظام سوبر ماركت إلكتروني</h3><p>متحكم PIC16F84A مع واجهة VB6 بين العتاد والبرمجيات.</p></div></div><div class="cta" style="margin-top:32px"><a class="btn ghost" href="https://github.com/hossamelkady?tab=repositories" target="_blank" rel="noopener">تصفح المشاريع مفتوحة المصدر على GitHub ←</a></div></section>
+  <section id="contact" class="rv">
+    <div class="contact">
+      <div class="eyebrow">تواصل</div>
+      <h2>خلّينا نبني حاجة قوية</h2>
+      <p class="sub" style="margin:0 auto 28px">عندك مشروع أو مشكلة عنيدة أو فريق محتاج خبير Backend؟ ابعتلي رسالة.</p>
+      <div class="cta">
+        <a class="btn wa" href="https://wa.me/201020633000?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20%D8%A3%D8%B3%D8%AA%D8%A7%D8%B0%20%D8%AD%D8%B3%D8%A7%D9%85%D8%8C%20%D8%B4%D9%81%D8%AA%20%D8%A7%D9%84%D8%A8%D9%88%D8%B1%D8%AA%D9%81%D9%88%D9%84%D9%8A%D9%88%20%D8%A8%D8%AA%D8%A7%D8%B9%D9%83%20%D9%88%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%AA%D9%83%D9%84%D9%85%20%D9%85%D8%B9%D8%A7%D9%83%20%D8%A8%D8%AE%D8%B5%D9%88%D8%B5%20%D9%85%D8%B4%D8%B1%D9%88%D8%B9." target="_blank" rel="noopener">راسلني على واتساب</a>
+        <a class="btn primary" href="mailto:hossam.elkady@gmail.com">hossam.elkady@gmail.com</a>
+        <a class="btn ghost" href="tel:+201020633000" dir="ltr">+20 102 063 3000</a>
+        <a class="btn ghost" href="assets/Hossam_Elkady_CV.pdf" download>حمّل السيرة الذاتية (PDF)</a>
+      </div>
+      <form class="cf" id="cf" action="https://formsubmit.co/ajax/hossam.elkady@gmail.com" method="POST">
+<input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off">
+<input type="hidden" name="_subject" value="Portfolio message"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_template" value="table">
+<input name="name" required placeholder="اسمك" aria-label="اسمك"><input name="email" type="email" required placeholder="بريدك الإلكتروني" aria-label="بريدك الإلكتروني">
+<textarea name="message" rows="5" required placeholder="احكيلي عن مشروعك" aria-label="احكيلي عن مشروعك"></textarea>
+<button class="btn primary" type="submit">إرسال</button><div class="msg" id="fm" role="status"></div></form>
+    </div>
+  </section>
+</main>
+<footer>© <span id="y"></span> حسام القاضي · القاهرة، مصر</footer>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-n]').forEach(c=>{const n=+c.dataset.n,s=c.dataset.s;let i=0;const t=setInterval(()=>{i+=Math.max(1,Math.ceil(n/40));if(i>=n){i=n;clearInterval(t)}c.textContent=i+s},30)});io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const MSG={"sending": "جاري الإرسال...", "ok": "شكراً! وصلتني رسالتك وهرد عليك قريباً.", "err": "تعذر الإرسال. راسلني بالإيميل أو واتساب."};
+const CODE=[["cm","<?php // profile"],["","\n"],["k","$hossam"],[""," = ["],["","  "],["s","'role'"],[""," => "],["s","'Senior Backend Developer'"],[""," ,"],["","\n  "],["s","'stack'"],[""," => ["],["s","'PHP'"],[""," ,"],["s","'Laravel'"],[""," ,"],["s","'MySQL'"],[""," ],"],["","\n  "],["s","'experience'"],[""," => "],["f","20"],[""," ,  "],["cm","// years"],["","\n  "],["s","'platforms'"],[""," => "],["f","180"],[""," ,"],["","\n  "],["s","'available'"],[""," => "],["k","true"],[""," ,"],["","\n];"]];
+(function(){const el=document.getElementById('code');const full=CODE.map(x=>x[1]).join('').length;
+const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;let n=reduce?full:0;
+function draw(){let left=n,out='';for(const[c,t]of CODE){if(left<=0)break;const s=t.slice(0,left);left-=t.length;const h=s.replace(/&/g,'&amp;').replace(/</g,'&lt;');out+=c?`<span class="${c}">${h}</span>`:h}
+el.innerHTML=out+(n<full?'<span class="caret"></span>':'<span class="caret"></span>')}
+draw();if(!reduce){const t=setInterval(()=>{n+=2;if(n>=full){n=full;clearInterval(t)}draw()},35)}})();
+const cf=document.getElementById('cf');cf.addEventListener('submit',async e=>{e.preventDefault();const m=document.getElementById('fm'),b=cf.querySelector('button');b.disabled=true;m.textContent=MSG.sending;
+try{const r=await fetch(cf.action,{method:'POST',headers:{Accept:'application/json'},body:new FormData(cf)});const j=await r.json();if(r.ok&&String(j.success)==='true'){m.textContent=MSG.ok;cf.reset()}else throw 0}catch(_){m.style.color='#f87171';m.textContent=MSG.err}b.disabled=false});
+
+</script>
+</body>
+</html>
