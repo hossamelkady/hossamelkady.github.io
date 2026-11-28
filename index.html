@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Hossam Elkady | Senior Backend Developer | PHP &amp; Laravel</title>
+<meta name="description" content="Hossam Elkady, Senior Backend Developer and Engineering Team Leader. 20+ years building PHP and Laravel platforms, APIs and enterprise systems. Available for freelance, projects and part-time work.">
+<meta property="og:title" content="Hossam Elkady | Senior Backend Developer | PHP & Laravel">
+<meta property="og:description" content="20+ years, 150+ platforms. PHP, Laravel, REST APIs, MySQL, team leadership.">
+<meta property="og:image" content="https://github.com/hossamelkady.png?size=400">
+<meta name="theme-color" content="#070b14">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23070b14'/><text x='50' y='66' font-size='52' text-anchor='middle' fill='%2338bdf8' font-family='monospace' font-weight='700'>HE</text></svg>">
+<style>
+:root{--bg:#070b14;--bg2:#0d1424;--card:#111a2e;--line:#1e2a45;--text:#e6ecf8;--mute:#93a1c0;--a:#38bdf8;--b:#a78bfa;--c:#34d399}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+.glow{position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(600px 400px at 15% 5%,rgba(56,189,248,.14),transparent),radial-gradient(700px 500px at 90% 20%,rgba(167,139,250,.13),transparent),radial-gradient(600px 500px at 50% 100%,rgba(52,211,153,.08),transparent)}
+nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(14px);background:rgba(7,11,20,.7);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px}
+.logo{font-weight:800;letter-spacing:.5px;font-family:ui-monospace,Menlo,monospace}
+.logo span{color:var(--a)}
+nav ul{display:flex;gap:26px;list-style:none;font-size:.92rem;color:var(--mute)}
+nav ul a:hover{color:var(--text)}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:12px;font-weight:600;font-size:.95rem;border:1px solid var(--line);transition:.25s}
+.btn.primary{background:linear-gradient(135deg,var(--a),var(--b));color:#06101f;border:0}
+.btn.primary:hover{transform:translateY(-2px);box-shadow:0 10px 30px rgba(56,189,248,.3)}
+.btn.ghost:hover{border-color:var(--a);color:var(--a)}
+.hero{padding:96px 0 72px;display:grid;grid-template-columns:1.4fr 1fr;gap:56px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:6px 14px;border:1px solid var(--line);border-radius:99px;font-size:.82rem;color:var(--mute);background:var(--bg2)}
+.dot{width:8px;height:8px;border-radius:50%;background:var(--c);box-shadow:0 0 0 0 rgba(52,211,153,.7);animation:pulse 2s infinite}
+@keyframes pulse{70%{box-shadow:0 0 0 10px rgba(52,211,153,0)}100%{box-shadow:0 0 0 0 rgba(52,211,153,0)}}
+h1{font-size:clamp(2.4rem,5.5vw,4.2rem);line-height:1.08;margin:22px 0 18px;font-weight:800;letter-spacing:-1.5px}
+.grad{background:linear-gradient(135deg,var(--a),var(--b) 60%,var(--c));-webkit-background-clip:text;background-clip:text;color:transparent}
+.lead{color:var(--mute);font-size:1.12rem;max-width:560px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
+.photo{position:relative;justify-self:center}
+.photo::before{content:"";position:absolute;inset:-14px;border-radius:50%;background:conic-gradient(from 0deg,var(--a),var(--b),var(--c),var(--a));filter:blur(22px);opacity:.55;animation:spin 9s linear infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.photo img{position:relative;width:300px;height:300px;border-radius:50%;object-fit:cover;border:4px solid var(--bg);background:var(--card)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-bottom:40px}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;text-align:center}
+.stat b{display:block;font-size:2.2rem;font-weight:800}
+.stat span{color:var(--mute);font-size:.88rem}
+section{padding:72px 0}
+.eyebrow{color:var(--a);font-family:ui-monospace,Menlo,monospace;font-size:.82rem;letter-spacing:2px;text-transform:uppercase}
+h2{font-size:clamp(1.8rem,3.5vw,2.5rem);margin:8px 0 14px;letter-spacing:-.5px}
+.sub{color:var(--mute);max-width:640px;margin-bottom:40px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;transition:.3s}
+.card:hover{transform:translateY(-6px);border-color:rgba(56,189,248,.5);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;font-size:1.4rem;background:linear-gradient(135deg,rgba(56,189,248,.18),rgba(167,139,250,.18));margin-bottom:16px}
+.card h3{font-size:1.15rem;margin-bottom:8px}
+.card p{color:var(--mute);font-size:.95rem}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.tag{font-size:.76rem;padding:4px 11px;border-radius:99px;background:rgba(56,189,248,.1);color:var(--a);border:1px solid rgba(56,189,248,.2)}
+.skills{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:20px}
+.skill h4{margin-bottom:12px;font-size:1rem;color:var(--b)}
+.timeline{position:relative;border-left:2px solid var(--line);margin-left:8px}
+.job{position:relative;padding:0 0 38px 32px}
+.job::before{content:"";position:absolute;left:-8px;top:6px;width:14px;height:14px;border-radius:50%;background:var(--a);box-shadow:0 0 0 4px var(--bg),0 0 18px var(--a)}
+.job .when{font-family:ui-monospace,Menlo,monospace;font-size:.8rem;color:var(--c)}
+.job h3{font-size:1.2rem;margin:4px 0 2px}
+.job .org{color:var(--mute);margin-bottom:8px}
+.job ul{margin-left:18px;color:var(--mute);font-size:.95rem}
+.job li{margin-bottom:4px}
+.work{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:18px}
+.work .card{padding:22px}
+.work small{color:var(--b);font-family:ui-monospace,Menlo,monospace;font-size:.75rem}
+.contact{text-align:center;background:linear-gradient(135deg,rgba(56,189,248,.1),rgba(167,139,250,.1));border:1px solid var(--line);border-radius:28px;padding:64px 24px}
+.contact .cta{justify-content:center}
+footer{padding:36px 0;text-align:center;color:var(--mute);font-size:.85rem;border-top:1px solid var(--line);margin-top:72px}
+.rv{opacity:0;transform:translateY(24px);transition:opacity .7s,transform .7s}
+.rv.in{opacity:1;transform:none}
+@media(max-width:820px){.hero{grid-template-columns:1fr;padding-top:56px;text-align:center}.lead{margin:0 auto}.cta{justify-content:center}.photo img{width:220px;height:220px}.stats{grid-template-columns:repeat(2,1fr)}nav ul{display:none}.photo{order:-1}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div class="glow"></div>
+<nav><div class="wrap">
+  <a class="logo" href="#top">&lt;<span>H</span>Elkady /&gt;</a>
+  <ul><li><a href="#about">About</a></li><li><a href="#services">Services</a></li><li><a href="#skills">Skills</a></li><li><a href="#experience">Experience</a></li><li><a href="#work">Work</a></li></ul>
+  <a class="btn primary" href="#contact">Hire me</a>
+</div></nav>
+
+<main id="top" class="wrap">
+  <header class="hero">
+    <div>
+      <span class="pill"><i class="dot"></i> Available for freelance, projects &amp; part-time</span>
+      <h1>Hi, I'm <span class="grad">Hossam Elkady</span>.<br>I build backends that scale.</h1>
+      <p class="lead">Senior Backend Developer and Engineering Team Leader with 20+ years in PHP and Laravel. I design secure APIs, fast databases and complete web platforms, from news portals with millions of page views to health-tech, e-learning and clinic systems.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:hossam.elkady@gmail.com">Start a project</a>
+        <a class="btn ghost" href="https://github.com/hossamelkady" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/hossamelkady" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+    <div class="photo"><img src="https://github.com/hossamelkady.png?size=600" alt="Hossam Elkady" onerror="this.style.display='none'"></div>
+  </header>
+
+  <div class="stats rv">
+    <div class="stat"><b class="grad" data-n="20" data-s="+">0</b><span>Years of experience</span></div>
+    <div class="stat"><b class="grad" data-n="150" data-s="+">0</b><span>Platforms delivered</span></div>
+    <div class="stat"><b class="grad" data-n="10" data-s="+">0</b><span>Years in senior backend roles</span></div>
+    <div class="stat"><b class="grad" data-n="2" data-s="+">0</b><span>Years leading engineering teams</span></div>
+  </div>
+
+  <section id="about" class="rv">
+    <div class="eyebrow">About</div>
+    <h2>Engineer, architect, team lead</h2>
+    <p class="sub">Since 2003 I have shipped software for the media, health, education, e-commerce and government sectors across Egypt, Saudi Arabia and the wider MENA region. I am hands-on with code and comfortable leading teams, running Agile sprints and turning business requirements into clean, maintainable systems. I have also worked on a school project and a multi-tenant project.</p>
+  </section>
+
+  <section id="services" class="rv">
+    <div class="eyebrow">Services</div>
+    <h2>What I can do for you</h2>
+    <p class="sub">Clear scope, honest timelines, working software with tests and documentation.</p>
+    <div class="grid">
+      <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></div><h3>Laravel web apps &amp; REST APIs</h3><p>Custom applications and secure JSON APIs with authentication, roles, validation and automated tests.</p><div class="tags"><span class="tag">Laravel</span><span class="tag">PHP 8</span><span class="tag">MySQL</span></div></div>
+      <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2M10 21v-3h4v3"/></svg></div><h3>Multi-tenant &amp; enterprise systems</h3><p>ERP, CRM and management systems built to grow, with clean architecture and reporting.</p><div class="tags"><span class="tag">Architecture</span><span class="tag">SaaS</span><span class="tag">Reporting</span></div></div>
+      <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.5-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.5-7 10-7 10z"/><path d="M8 12h2l1.5-3 2 6 1.5-3h1"/></svg></div><h3>Medical &amp; clinic systems</h3><p>Patients, visits, appointments, finances and reports for clinics, labs and hospitals.</p><div class="tags"><span class="tag">Healthcare</span><span class="tag">Booking</span><span class="tag">Billing</span></div></div>
+      <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13l-2 2M14 11l2-2M3 21l5-5"/><path d="M8 8l8 8-2.5 2.5a4 4 0 0 1-5.7 0L5.5 16.2a4 4 0 0 1 0-5.7zM15 3l6 6M12 6l6 6" /></svg></div><h3>Integrations &amp; payments</h3><p>Payment gateways, third-party APIs, webhooks, cron jobs and automation scripts.</p><div class="tags"><span class="tag">Paymob</span><span class="tag">Fawry</span><span class="tag">Webhooks</span></div></div>
+      <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5 5L3 18l3 3 6.7-6.7a4 4 0 0 0 5-5l-2.4 2.4-2.6-.6-.6-2.6z"/></svg></div><h3>Bug fixing &amp; legacy upgrades</h3><p>Find the root cause, fix it, and modernise old PHP code without breaking what works.</p><div class="tags"><span class="tag">Debugging</span><span class="tag">Refactoring</span><span class="tag">Performance</span></div></div>
+      <div class="card"><div class="ic"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#38bdf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 15c-1.5 1.3-2 5-2 5s3.7-.5 5-2c.7-.8.7-2.1-.1-2.9a2.2 2.2 0 0 0-2.9-.1z"/><path d="M12 15l-3-3a22 22 0 0 1 2-4 12 12 0 0 1 11-5c0 2.7-.8 7.5-5 11a22 22 0 0 1-4 2zM9 12H4s.6-3 2-4c1.6-1 5 0 5 0M12 15v5s3-.6 4-2c1-1.6 0-5 0-5"/></svg></div><h3>Deployment &amp; consulting</h3><p>Server setup, CI/CD, database tuning and technical advice for your team or product.</p><div class="tags"><span class="tag">Linux</span><span class="tag">Git CI/CD</span><span class="tag">Azure</span></div></div>
+    </div>
+  </section>
+
+  <section id="skills" class="rv">
+    <div class="eyebrow">Skills</div>
+    <h2>Tools I work with</h2>
+    <p class="sub" style="margin-bottom:28px"></p>
+    <div class="skills">
+      <div class="card skill"><h4>Backend</h4><div class="tags" style="margin-top:0"><span class="tag">PHP</span><span class="tag">Laravel</span><span class="tag">CodeIgniter</span><span class="tag">REST APIs</span><span class="tag">MVC / HMVC</span><span class="tag">OOP</span></div></div>
+      <div class="card skill"><h4>Data &amp; DevOps</h4><div class="tags" style="margin-top:0"><span class="tag">MySQL</span><span class="tag">Query optimisation</span><span class="tag">Caching</span><span class="tag">Linux</span><span class="tag">Git</span><span class="tag">CI/CD</span><span class="tag">Azure</span></div></div>
+      <div class="card skill"><h4>Systems</h4><div class="tags" style="margin-top:0"><span class="tag">Odoo ERP</span><span class="tag">Custom ERP &amp; CRM</span><span class="tag">E-commerce</span><span class="tag">E-learning</span></div></div>
+      <div class="card skill"><h4>Leadership</h4><div class="tags" style="margin-top:0"><span class="tag">Agile / Scrum</span><span class="tag">Product management</span><span class="tag">Solution design</span><span class="tag">Mentoring</span></div></div>
+    </div>
+  </section>
+
+  <section id="experience" class="rv">
+    <div class="eyebrow">Experience</div>
+    <h2>Career highlights</h2>
+    <p class="sub"></p>
+    <div class="timeline">
+      <div class="job"><span class="when">2022 – 2026</span><h3>Senior Backend Developer</h3><div class="org">ALYAUM Holding Group for Press, Printing &amp; Publishing</div><ul><li>Built backend services for high-traffic news portals and internal publishing systems.</li><li>Optimised MySQL, caching layers and secure APIs serving millions of page views.</li></ul></div>
+      <div class="job"><span class="when">2021 – 2022</span><h3>Senior Backend Developer</h3><div class="org">Egysite</div><ul><li>Delivered multi-tenant e-commerce and corporate platforms with Laravel and CodeIgniter.</li><li>Integrated payment gateways, CRM tools and real-time reporting.</li></ul></div>
+      <div class="job"><span class="when">2019 – 2020</span><h3>Engineering Team Leader</h3><div class="org">Chefaa, Egypt's health-tech and e-pharmacy platform</div><ul><li>Led a squad of backend and frontend developers through Agile sprints and code reviews.</li><li>Built services for orders, live inventory and supply-chain integrations.</li></ul></div>
+      <div class="job"><span class="when">2019 – 2020</span><h3>Team Leader</h3><div class="org">Shifters</div><ul><li>Drove Agile adoption and delivery of client digital products across the full SDLC.</li></ul></div>
+      <div class="job"><span class="when">2017 – 2019</span><h3>Project Manager</h3><div class="org">eMarketingAcademy &amp; Brandkey</div><ul><li>Delivered e-learning platforms and web solutions, from scope to launch.</li></ul></div>
+      <div class="job"><span class="when">2013 – 2017</span><h3>Project Manager &amp; Senior Engineer</h3><div class="org">Topline, Saudi Arabia</div><ul><li>Ran large software projects, including government and commercial portals.</li></ul></div>
+      <div class="job"><span class="when">2003 – 2013</span><h3>Senior PHP Developer and early leadership roles</h3><div class="org">Hendawy Group, Sanatech, Web Technologies and others</div><ul><li>Enterprise database models, backend engines and business automation. Founded a web services company.</li></ul></div>
+    </div>
+    <p class="sub" style="margin-top:8px"><b>Education:</b> B.Eng. Computer and Control Systems, Mansoura University (2003). <b>Languages:</b> Arabic (native), English (professional).</p>
+  </section>
+
+  <section id="work" class="rv">
+    <div class="eyebrow">Selected work</div>
+    <h2>Platforms I have built or led</h2>
+    <p class="sub">A sample of the 150+ projects. Open-source demos and tools are on my GitHub.</p>
+    <div class="work">
+      <div class="card"><small>HEALTH-TECH</small><h3>Chefaa</h3><p>Core backend and pharmacy order workflows.</p></div>
+      <div class="card"><small>NEWS &amp; MEDIA</small><h3>Alyaum</h3><p>High-concurrency publishing platform and training portals.</p></div>
+      <div class="card"><small>AUTOMOTIVE</small><h3>Saudi Auto</h3><p>Content architecture and vehicle database.</p></div>
+      <div class="card"><small>SPORTS</small><h3>Saudi Gymnastics</h3><p>Federation portal with tournament information.</p></div>
+      <div class="card"><small>HEALTHCARE</small><h3>Verde Care</h3><p>APIs, client booking and patient records.</p></div>
+      <div class="card"><small>E-LEARNING</small><h3>Khod Course</h3><p>Course delivery, video access control and assessments.</p></div>
+      <div class="card"><small>TOURISM</small><h3>Egypt Holidays Tours</h3><p>Package search, booking engine and payment flow.</p></div>
+      <div class="card"><small>CLINIC SYSTEM</small><h3>Dental clinic management</h3><p>Doctors, patients, visits, appointments, finance and reports.</p></div>
+    </div>
+    <div class="cta" style="margin-top:32px"><a class="btn ghost" href="https://github.com/hossamelkady?tab=repositories" target="_blank" rel="noopener">Browse open-source projects on GitHub →</a></div>
+  </section>
+
+  <section id="contact" class="rv">
+    <div class="contact">
+      <div class="eyebrow">Contact</div>
+      <h2>Let's build something solid</h2>
+      <p class="sub" style="margin:0 auto 28px">Have a project, a bug that will not die or a team that needs a senior backend hand? Send me a message.</p>
+      <div class="cta">
+        <a class="btn primary" href="mailto:hossam.elkady@gmail.com">hossam.elkady@gmail.com</a>
+        <a class="btn ghost" href="tel:+201020633000" dir="ltr">+20 102 063 3000</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/hossamelkady" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/hossamelkady" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>© <span id="y"></span> Hossam Elkady · Cairo, Egypt</footer>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');e.target.querySelectorAll('[data-n]').forEach(c=>{const n=+c.dataset.n,s=c.dataset.s;let i=0;const t=setInterval(()=>{i+=Math.max(1,Math.ceil(n/40));if(i>=n){i=n;clearInterval(t)}c.textContent=i+s},30)});io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+</script>
+</body>
+</html>
