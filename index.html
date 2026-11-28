@@ -144,9 +144,9 @@ body[dir=rtl]{font-family:"Segoe UI",Tahoma,"Noto Sans Arabic",system-ui,sans-se
         <a class="btn ghost" href="tel:+201020633000" dir="ltr">+20 102 063 3000</a>
         <a class="btn ghost" href="assets/Hossam_Elkady_CV.pdf" download>Download CV (PDF)</a>
       </div>
-      <form class="cf" id="cf" action="https://formsubmit.co/ajax/hossam.elkady@gmail.com" method="POST">
+      <form class="cf" id="cf" action="https://formsubmit.co/hossam.elkady@gmail.com" method="POST">
 <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off">
-<input type="hidden" name="_subject" value="Portfolio message"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_template" value="table">
+<input type="hidden" name="_subject" value="Portfolio message"><input type="hidden" name="_captcha" value="false"><input type="hidden" name="_next" value="https://hossamelkady.github.io/index.html?sent=1#contact"><input type="hidden" name="_template" value="table">
 <input name="name" required placeholder="Your name" aria-label="Your name"><input name="email" type="email" required placeholder="Your email" aria-label="Your email">
 <textarea name="message" rows="5" required placeholder="Tell me about your project" aria-label="Tell me about your project"></textarea>
 <button class="btn primary" type="submit">Send message</button><div class="msg" id="fm" role="status"></div></form>
@@ -165,8 +165,7 @@ const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;let n=reduce?
 function draw(){let left=n,out='';for(const[c,t]of CODE){if(left<=0)break;const s=t.slice(0,left);left-=t.length;const h=s.replace(/&/g,'&amp;').replace(/</g,'&lt;');out+=c?`<span class="${c}">${h}</span>`:h}
 el.innerHTML=out+(n<full?'<span class="caret"></span>':'<span class="caret"></span>')}
 draw();if(!reduce){const t=setInterval(()=>{n+=2;if(n>=full){n=full;clearInterval(t)}draw()},35)}})();
-const cf=document.getElementById('cf');cf.addEventListener('submit',async e=>{e.preventDefault();const m=document.getElementById('fm'),b=cf.querySelector('button');b.disabled=true;m.textContent=MSG.sending;
-try{const r=await fetch(cf.action,{method:'POST',headers:{Accept:'application/json'},body:new FormData(cf)});const j=await r.json();if(r.ok&&String(j.success)==='true'){m.textContent=MSG.ok;cf.reset()}else throw 0}catch(_){m.style.color='#f87171';m.textContent=MSG.err}b.disabled=false});
+if(location.search.includes('sent=1')){document.getElementById('fm').textContent=MSG.ok}
 
 </script>
 </body>
